@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Prediksi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Hasil Prediksi Diabetes</h1>
+        <div class="result">
+            <h2>Prediksi: {{ result.prediction }}</h2>
+            <p>Probabilitas Tidak Diabetes: {{ result.proba_no }}%</p>
+            <p>Probabilitas Diabetes: {{ result.proba_yes }}%</p>
+        </div>
+        <a href="/">Kembali ke Form</a>
+    </div>
+</body>
+</html>
